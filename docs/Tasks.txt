@@ -1,0 +1,69 @@
+Shipping Cost Calculator – Task Distribution
+User 1 – Configure the Spring Container
+Main objective: Set up the Spring IoC Container.
+
+Tasks:
+1. Create the Spring configuration class.
+2. Configure component scanning or Java-based bean configuration.
+3. Set up the application context.
+4. Ensure Spring can discover and manage the application components.
+Expected result: The application has a working Spring Container.
+
+
+User 2 – Register Application Classes as Spring Beans
+Main objective: Convert existing Java classes into Spring-managed beans.
+
+Tasks:
+1. Register ShippingCostCalculator implementations as Spring beans.
+2. Register ShippingCalculatorFactory as a Spring bean.
+3. Register ShippingService as a Spring bean.
+4. Use appropriate annotations such as @Component and @Service.
+5. Verify that Spring can create all required beans.
+Expected result: All required application objects are managed by Spring.
+
+
+User 3 – Implement Constructor-Based Dependency Injection
+Main objective: Replace manually assigned dependencies with constructor injection.
+
+Tasks:
+1. Update ShippingCalculatorFactory to receive calculator implementations through its constructor.
+2. Update ShippingService to receive ShippingCalculatorFactory through its constructor.
+3. Use Spring to inject the required dependencies.
+4. Remove unnecessary manual dependency assignments.
+5. Verify that the dependencies are correctly injected.
+Expected result: Application classes receive their dependencies through Spring constructor injection.
+
+
+User 4 – Transfer Object Creation to the IoC Container
+Main objective: Remove manual object creation from the application.
+
+Tasks:
+1. Refactor the main method.
+2. Remove manual object creation using new for application components.
+3. Initialize the Spring Application Context.
+4. Retrieve ShippingService from the Spring Container.
+5. Use the retrieved service to execute shipping calculations.
+Expected result: Spring creates and manages the application objects instead of the main method.
+
+
+User 5 – Integration and Verification
+Main objective: Ensure the complete application works after the Spring refactoring.
+
+Tasks:
+1. Integrate the work from Users 1–4.
+2. Verify that all required beans are registered.
+3. Verify that constructor injection works correctly.
+4. Verify that the factory selects the correct shipping calculator.
+5. Test Standard Domestic Shipping.
+6. Test Express International Shipping.
+7. Confirm that shipping costs remain unchanged after refactoring.
+8. Ensure the application runs successfully using Spring.
+Expected result: A fully working Spring-managed Shipping Cost Calculator.
+
+Task overview
+User	Main responsibility	Main deliverable
+User 1	Spring Container configuration	Configuration class
+User 2	Bean registration	Spring-managed components
+User 3	Constructor DI	Updated constructors
+User 4	IoC object creation	Updated main method
+User 5	Integration and testing	Working application
