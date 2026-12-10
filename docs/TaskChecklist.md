@@ -14,12 +14,19 @@
 - [ ] Use appropriate annotations such as `@Component` and `@Service`.
 - [ ] Verify that Spring can create all required beans.
 
-## Tukue – Implement Constructor-Based Dependency Injection (Wait for Anas and Padma)
-- [ ] Update `ShippingCalculatorFactory` to receive calculator implementations through its constructor.
-- [ ] Update `ShippingService` to receive `ShippingCalculatorFactory` through its constructor.
-- [ ] Use Spring to inject the required dependencies.
-- [ ] Remove unnecessary manual dependency assignments.
-- [ ] Verify that dependencies are correctly injected.
+## Tukue – Implement Constructor-Based Dependency Injection (Based on PR #3)
+- [x] Update `ShippingCalculatorFactory` to receive calculator implementations through its constructor.
+- [x] Update `ShippingService` to receive `ShippingCalculatorFactory` through its constructor.
+- [x] Use Spring to inject the required dependencies.
+- [x] Remove unnecessary manual dependency assignments.
+- [x] Verify that dependencies are correctly injected.
+
+The existing single constructors and final dependency fields already provide constructor injection
+once PR #3 registers the beans. Spring supplies all calculator beans to the factory and the factory
+bean to the service; `@Autowired` is unnecessary for a single constructor. No additional manual
+dependency assignments needed removal in these classes. `ConstructorInjectionTest` checks the
+injected calculator identities, all four example prices, and unsupported shipping combinations.
+Removing manual application wiring from `Main` remains part of Jay's task 4.
 
 ## Jay – Transfer Object Creation to the IoC Container (Wait for Anas, Padma and Anas)
 - [ ] Refactor the `main` method.
