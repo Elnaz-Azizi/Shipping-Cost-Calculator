@@ -28,12 +28,13 @@ dependency assignments needed removal in these classes. `ConstructorInjectionTes
 injected calculator identities, all four example prices, and unsupported shipping combinations.
 Removing manual application wiring from `Main` remains part of Jay's task 4.
 
-## Jay – Transfer Object Creation to the IoC Container (Wait for Anas, Padma and Anas)
-- [ ] Refactor the `main` method.
-- [ ] Remove manual object creation using `new` for application components.
-- [ ] Initialize the Spring Application Context.
-- [ ] Retrieve `ShippingService` from the Spring Container.
-- [ ] Use the retrieved service to execute shipping calculations.
+## Jay – Transfer Object Creation to the IoC Container
+
+- [x] Refactor the `main` method.
+- [x] Remove manual object creation for application components.
+- [x] Initialize the Spring Application Context.
+- [x] Retrieve `ShippingService` from the container.
+- [x] Use the Spring-managed service to perform calculations.
 
 ## Carl – Integration and Verification (Wait for everyone)
 - [ ] Integrate the work from Users 1–4.
