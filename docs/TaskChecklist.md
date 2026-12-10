@@ -54,7 +54,7 @@ Removing manual application wiring from `Main` remains part of Jay's task 4.
 ### Tukue
 - [ ] Bean creation logging implemented using `@PostConstruct`.
 ### Anas
-- [ ] Shipping prices externalised using `application.properties` and `@Value`.
+- [x] Shipping prices externalised using `application.properties` and `@Value`.
 ### Jay
 - [ ] Development and production Spring profiles implemented.
 ### Carl
