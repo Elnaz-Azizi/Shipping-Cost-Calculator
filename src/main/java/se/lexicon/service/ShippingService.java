@@ -1,7 +1,9 @@
 package se.lexicon.service;
 
 import se.lexicon.model.ShippingRequest;
+import org.springframework.stereotype.Service;
 
+@Service
 public class ShippingService {
     private final ShippingCalculatorFactory factory;
 

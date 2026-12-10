@@ -1,9 +1,10 @@
 package se.lexicon.service;
 
 import se.lexicon.model.ShippingRequest;
-
+import org.springframework.stereotype.Component;
 import java.util.List;
 
+@Component
 public class ShippingCalculatorFactory {
 
     private final List<ShippingCostCalculator> calculators;
