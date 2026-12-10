@@ -14,8 +14,6 @@ is being shipped.
 
 Fork the repository to get started:
 
-🔗 **[Shipping Cost Calculator Repository](https://github.com/mehrdad-javan/Shipping-Cost-Calculator)**
-
 > **Note:** Make sure to fork the repository to your own GitHub account before cloning it locally.
 
 ---
