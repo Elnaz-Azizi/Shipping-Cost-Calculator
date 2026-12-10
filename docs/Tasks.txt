@@ -1,5 +1,5 @@
 Shipping Cost Calculator – Task Distribution
-User 1 – Configure the Spring Container
+Anas – Configure the Spring Container
 Main objective: Set up the Spring IoC Container.
 
 Tasks:
@@ -10,7 +10,7 @@ Tasks:
 Expected result: The application has a working Spring Container.
 
 
-User 2 – Register Application Classes as Spring Beans
+Padma – Register Application Classes as Spring Beans
 Main objective: Convert existing Java classes into Spring-managed beans.
 
 Tasks:
@@ -22,7 +22,7 @@ Tasks:
 Expected result: All required application objects are managed by Spring.
 
 
-User 3 – Implement Constructor-Based Dependency Injection
+Tukue – Implement Constructor-Based Dependency Injection
 Main objective: Replace manually assigned dependencies with constructor injection.
 
 Tasks:
@@ -34,7 +34,7 @@ Tasks:
 Expected result: Application classes receive their dependencies through Spring constructor injection.
 
 
-User 4 – Transfer Object Creation to the IoC Container
+Jay – Transfer Object Creation to the IoC Container
 Main objective: Remove manual object creation from the application.
 
 Tasks:
@@ -46,7 +46,7 @@ Tasks:
 Expected result: Spring creates and manages the application objects instead of the main method.
 
 
-User 5 – Integration and Verification
+Carl – Integration and Verification
 Main objective: Ensure the complete application works after the Spring refactoring.
 
 Tasks:
