@@ -53,6 +53,7 @@ The application consists of the following components:
 - Created the `AppConfig` configuration class.
 - Configured `@Configuration` and `@ComponentScan`.
 - Enabled automatic discovery of Spring components.
+- Configured GitHub Actions CI using Java 25 and Maven.
 
 **Status:** Implemented, merged and locally verified.
 
@@ -148,10 +149,12 @@ verification remain pending.
 
 ### 7.3 Externalised Shipping Prices – Anas
 
-- Move shipping prices to `application.properties`.
-- Inject configuration values using `@Value`.
+- Moved existing shipping prices to `application.properties`.
+- Configured property loading in `AppConfig` and constructor injection using `@Value`.
+- Preserved the original default rates and added a test for property overrides.
+- Additional shipping strategies and profile-specific rates remain with their assigned owners.
 
-**Status:** Pending.
+**Status:** Implementation prepared; local and CI verification pending.
 
 ### 7.4 Development and Production Profiles – Jay
 
