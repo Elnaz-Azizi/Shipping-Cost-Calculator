@@ -67,3 +67,15 @@ User 2	Bean registration	Spring-managed components
 User 3	Constructor DI	Updated constructors
 User 4	IoC object creation	Updated main method
 User 5	Integration and testing	Working application
+
+Optional Tasks
+
+Padma: Add the two additional shipping strategies.
+
+Tukue: Implement bean creation logging using @PostConstruct.
+
+Anas: Externalise shipping prices using application.properties and @Value.
+
+Jay: Implement development and production Spring profiles.
+
+Carl: Final integration and testing.

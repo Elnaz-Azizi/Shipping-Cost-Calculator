@@ -2,17 +2,17 @@
 # Shipping Cost Calculator – Task Checklist
 
 ## Anas – Configure the Spring Container
-- [ ] Create the Spring configuration class.
-- [ ] Configure component scanning or Java-based bean configuration.
-- [ ] Set up the Spring Application Context.
-- [ ] Ensure Spring can discover and manage application components.
+- [x] Create the Spring configuration class.
+- [x] Configure component scanning or Java-based bean configuration.
+- [x] Set up the Spring Application Context.
+- [x] Ensure Spring can discover and manage application components.
 
 ## Padma – Register Application Classes as Spring Beans (Wait for Anas)
-- [ ] Register shipping calculator implementations as Spring beans.
-- [ ] Register `ShippingCalculatorFactory` as a Spring bean.
-- [ ] Register `ShippingService` as a Spring bean.
-- [ ] Use appropriate annotations such as `@Component` and `@Service`.
-- [ ] Verify that Spring can create all required beans.
+- [x] Register shipping calculator implementations as Spring beans.
+- [x] Register `ShippingCalculatorFactory` as a Spring bean.
+- [x] Register `ShippingService` as a Spring bean.
+- [x] Use appropriate annotations such as `@Component` and `@Service`.
+- [x] Verify that Spring can create all required beans.
 
 ## Tukue – Implement Constructor-Based Dependency Injection (Based on PR #3)
 - [x] Update `ShippingCalculatorFactory` to receive calculator implementations through its constructor.
@@ -48,13 +48,14 @@ Removing manual application wiring from `Main` remains part of Jay's task 4.
 
 ---
 
-## Final Project Acceptance Checklist
-- [ ] Spring IoC Container is configured.
-- [ ] Application classes are registered as Spring beans.
-- [ ] Constructor-based dependency injection is implemented.
-- [ ] Factory receives calculator dependencies from Spring.
-- [ ] Service receives its factory dependency from Spring.
-- [ ] Main method no longer manually creates application objects.
-- [ ] Spring manages the complete object graph.
-- [ ] Original shipping calculation logic remains unchanged.
-- [ ] Both shipping strategies work correctly.
+## Final Optional Tasks Checklist
+### Padma
+- [ ] Two additional shipping strategies implemented.
+### Tukue
+- [ ] Bean creation logging implemented using `@PostConstruct`.
+### Anas
+- [ ] Shipping prices externalised using `application.properties` and `@Value`.
+### Jay
+- [ ] Development and production Spring profiles implemented.
+### Carl
+- [ ] All optional features integrated and tested.
