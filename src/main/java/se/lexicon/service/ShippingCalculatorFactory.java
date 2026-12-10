@@ -9,6 +9,9 @@ public class ShippingCalculatorFactory {
 
     private final List<ShippingCostCalculator> calculators;
 
+    /**
+     * Spring injects all ShippingCostCalculator beans through this sole constructor.
+     */
     public ShippingCalculatorFactory(List<ShippingCostCalculator> calculators) {
         this.calculators = calculators;
     }

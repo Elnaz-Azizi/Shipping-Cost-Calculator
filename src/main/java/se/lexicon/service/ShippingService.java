@@ -7,6 +7,9 @@ import org.springframework.stereotype.Service;
 public class ShippingService {
     private final ShippingCalculatorFactory factory;
 
+    /**
+     * Spring injects the factory bean through this sole constructor.
+     */
     public ShippingService(ShippingCalculatorFactory factory) {
         this.factory = factory;
     }
