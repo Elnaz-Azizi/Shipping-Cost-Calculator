@@ -37,14 +37,14 @@ Removing manual application wiring from `Main` remains part of Jay's task 4.
 - [x] Use the Spring-managed service to perform calculations.
 
 ## Carl – Integration and Verification (Wait for everyone)
-- [ ] Integrate the work from Users 1–4.
-- [ ] Verify that all required beans are registered.
-- [ ] Verify that constructor injection works correctly.
-- [ ] Verify that the factory selects the correct shipping calculator.
-- [ ] Test Standard Domestic Shipping.
-- [ ] Test Express International Shipping.
-- [ ] Confirm that shipping costs remain unchanged after refactoring.
-- [ ] Ensure the application runs successfully using Spring.
+- [x] Integrate the work from Users 1–4.
+- [x] Verify that all required beans are registered.
+- [x] Verify that constructor injection works correctly.
+- [x] Verify that the factory selects the correct shipping calculator.
+- [x] Test Standard Domestic Shipping.
+- [x] Test Express International Shipping.
+- [x] Confirm that shipping costs remain unchanged after refactoring.
+- [x] Ensure the application runs successfully using Spring.
 
 ---
 
